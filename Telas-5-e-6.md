@@ -6,5 +6,11 @@ A primeira possui uma três imagens em sua parte superior, uma de fundo até a m
 
 ![image](https://github.com/user-attachments/assets/7118f494-82fd-4ebf-869a-6a91d8a01375)
 
+ImageButton: Imagens nos cantos superiores.
 
+TextButton: Botao que abre as estatísticas.
+
+Container: imagem de fundo na metade superior, armazena a text na inferior da primeira e a tabela na segunda
+
+table: para a tabela das estatísticas  
 
