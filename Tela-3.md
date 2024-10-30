@@ -1,8 +1,11 @@
 
+![image](https://github.com/user-attachments/assets/dbaa0c3b-9e71-48db-b373-6bb037e1626a)
+
+
 ![image](https://github.com/user-attachments/assets/f6e8559c-aad4-4f60-be51-d51907ad004a)
 
 
-Essa é a tela da AFC ela possui quatro uma divisão na parte de cima que contém o A e o texto da sigla AFC(American Football Conference) e um botão que é uma imagem para voltar para a segunda tela. Além da imagem de fundo, no corpo temos quatro divisões que possuem quatro times. Cada divisão possui um texto acima de si com norte, sul, leste ou oeste, referente a sua posição. 
+Essas são as telas de conferência, elas possuem uma divisão na parte de cima que contém a imagem do A ou N e o texto da sigla AFC(American Football Conference)  ou NFC (National Football Conference) e um botão que é uma imagem para voltar para a segunda tela. Além da imagem de fundo, no corpo temos quatro divisões que possuem quatro times. Cada divisão possui um texto acima de si com norte, sul, leste ou oeste, referente a sua posição. 
 
 Imagem de Fundo: Usar um Container com BoxDecoration para definir a imagem de fundo.
 
